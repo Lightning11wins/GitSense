@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # GitSense, a lightweight desktop Git client for local and SSH repos.
-# Copyright (C) 2026  Lightning11wins
+# Copyright (C) 2026  LightSys Technology Services, Inc.
 #
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
